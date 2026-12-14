@@ -12,7 +12,7 @@
   Dasturlash bilan shug'ullanaman<br>
   O'qiyman: <b>Al-Xorazmiy vorislari</b> (Samarqand)<br>
   Hozir o'rganayapman: HTML, Python, Git<br>
-  Yangi loyihalar ustida ishlayapman<br>
+  Yangi   loyihalar ustida ishlayapman<br>
   Samarqand, O'zbekiston<br>
   Aloqa: <b>sameyevichsameyevich@gmail.com</b>
 </p> t.me/Sunnatjonrakhatov
