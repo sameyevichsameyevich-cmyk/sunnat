@@ -30,7 +30,7 @@
 
 ---
 
-<h2 align="center"> Menga yozing</h2>
+<h2 align="center"> Menga yozing sameyevichsameyevich@gmail.com </h2>
 
 <p align="center">
   <a href="mailto:sameyevichsameyevich@gmail.com">
